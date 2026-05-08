@@ -1,0 +1,570 @@
+<html lang="cs"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACK CROWN BARBERS | Prémiový barbershop Praha</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        @keyframes kenburns {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        .animate-kenburns {
+            animation: kenburns 20s ease-out infinite alternate;
+        }
+
+        .bg-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Glass Cards Stack Effect */
+        .glass-card-stack:hover .glass-card:nth-child(1) { transform: rotate(-12deg) translateX(-20px); }
+        .glass-card-stack:hover .glass-card:nth-child(2) { transform: rotate(0deg) scale(1.05) z-index: 10; }
+        .glass-card-stack:hover .glass-card:nth-child(3) { transform: rotate(12deg) translateX(20px); }
+    </style>
+</head>
+<body class="antialiased text-stone-900 bg-[#F7F7F6] selection:bg-amber-600 selection:text-white">
+
+    <div class="sm:p-4 lg:p-6 max-w-[1600px] mx-auto pt-2 pr-2 pb-2 pl-2">
+        
+        <!-- 1. HERO SEKCE -->
+        <header class="relative w-full h-[95vh] min-h-[700px] rounded-[2rem] overflow-hidden shadow-2xl bg-stone-950">
+            
+            <div class="absolute inset-0 overflow-hidden rounded-[2rem]">
+                <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Interiér barbershopu" class="w-full h-full object-cover opacity-50 grayscale-[30%] animate-kenburns">
+            </div>
+            
+            <div class="absolute inset-0 bg-gradient-to-b via-stone-950/40 from-stone-950/80 to-stone-950/90"></div>
+
+            <!-- Navigace -->
+            <nav class="relative z-20 flex items-center justify-between px-6 py-6 sm:px-10">
+                <div class="flex items-center gap-3">
+                    <div class="backdrop-blur-md p-2 rounded-xl border flex items-center justify-center bg-white/5 border-white/10 text-amber-500 shadow-[0_0_15px_rgba(245,158,11,0.1)]">
+                        <iconify-icon icon="solar:crown-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <span class="text-lg font-medium tracking-tight text-white uppercase">Black Crown</span>
+                </div>
+
+                <div class="hidden md:flex gap-1 bg-white/5 border-white/10 border rounded-full p-1.5 backdrop-blur-md items-center">
+                    <a href="#o-nas" class="px-5 py-2 text-sm rounded-full transition-colors text-white/80 hover:text-white hover:bg-white/10">O nás</a>
+                    <a href="#sluzby" class="px-5 py-2 text-sm rounded-full transition-colors text-white/80 hover:text-white hover:bg-white/10">Služby</a>
+                    <a href="#reference" class="px-5 py-2 text-sm rounded-full transition-colors text-white/80 hover:text-white hover:bg-white/10">Reference</a>
+                    <a href="#rezervace" class="px-5 py-2 text-sm rounded-full transition-colors text-amber-500 hover:text-amber-400 hover:bg-white/10">Rezervace</a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#oteviraci-doba" class="group flex items-center gap-3 pl-5 pr-1.5 py-1.5 rounded-full transition-all hover:scale-[1.02] bg-white/10 backdrop-blur-md border border-white/10 hover:border-white/20">
+                        <span class="text-sm font-medium text-white">Otevírací doba</span>
+                        <span class="w-8 h-8 rounded-full flex items-center justify-center bg-white text-stone-950 transition-transform group-hover:rotate-12">
+                            <iconify-icon icon="solar:clock-circle-linear" width="16" height="16" stroke-width="1.5"></iconify-icon>
+                        </span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Hero Obsah -->
+            <div class="sm:p-10 flex flex-col z-10 w-full h-full pt-32 pr-6 pb-16 pl-6 absolute bottom-0 left-0 items-center justify-center">
+    <div class="absolute inset-0 -z-20 overflow-hidden rounded-[2rem]">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&amp;w=2940&amp;auto=format&amp;fit=crop" alt="Spokojený klient s novým střihem" class="w-full h-full object-cover opacity-60 grayscale-[30%] animate-kenburns">
+    </div>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b via-stone-950/50 from-stone-950/80 to-stone-950/90 rounded-[2rem]"></div>
+    <div class="text-center max-w-4xl reveal relative z-10">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 text-xs font-medium tracking-wider uppercase backdrop-blur-md rounded-full border text-amber-500 bg-amber-500/10 border-amber-500/20">
+            <iconify-icon icon="solar:star-linear" width="14" height="14"></iconify-icon>
+            Prémiový barbershop — Praha
+        </span>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl leading-[1.05] font-medium tracking-tighter mb-6 text-white">
+            Prémiový střih.<br>Ostrý styl.<br><span class="text-white/60">Sebevědomý vzhled.</span>
+        </h1>
+        <p class="text-lg sm:text-xl font-light leading-relaxed mb-10 max-w-2xl mx-auto text-white/70">
+            Moderní barbershop pro muže, kteří chtějí vypadat upraveně, sebejistě a bez kompromisů.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="#rezervace" class="group w-full sm:w-auto inline-flex items-center justify-center gap-4 pl-8 pr-2 py-2 rounded-full hover:shadow-xl hover:shadow-amber-500/20 transition-all bg-amber-600 text-white">
+                <span class="text-base font-medium">Rezervovat termín</span>
+                <span class="w-12 h-12 rounded-full flex items-center justify-center bg-white/20 text-white transition-transform group-hover:translate-x-1">
+                    <iconify-icon icon="solar:calendar-add-linear" width="20" height="20" stroke-width="1.5"></iconify-icon>
+                </span>
+            </a>
+            <a href="#sluzby" class="group w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full transition-all text-white hover:bg-white/5 border border-transparent hover:border-white/10">
+                <span class="text-base font-medium">Zobrazit služby</span>
+                <iconify-icon icon="solar:arrow-down-linear" width="20" height="20" stroke-width="1.5" class="transition-transform group-hover:translate-y-1"></iconify-icon>
+            </a>
+        </div>
+    </div>
+</div>
+        </header>
+
+        <!-- 2. O NÁS -->
+        <section id="o-nas" class="mt-24 sm:mt-32 px-4 sm:px-6 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                <div class="lg:col-span-6">
+                    <span class="text-amber-600 font-medium uppercase text-xs tracking-wider mb-4 block">Proč BLACK CROWN</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight mb-6 text-stone-950">
+                        Nejde jen o střih. Jde o první dojem.
+                    </h2>
+                    <p class="text-stone-600 text-lg leading-relaxed mb-6 font-light">
+                        Dobrý střih dokáže změnit to, jak působíš na lidi — i to, jak se cítíš sám. U nás nejde o rychlé ostříhání. Jde o precizní práci, pohodlnou atmosféru a výsledek, se kterým odcházíš sebevědomější.
+                    </p>
+                    <p class="text-stone-500 text-base leading-relaxed mb-10 font-light">
+                        Každý střih přizpůsobíme tvaru obličeje, stylu vlasů a tomu, jak chceš působit. Sedni si, dej si kávu a nech zbytek na nás.
+                    </p>
+                    
+                    <div class="flex gap-12 border-t pt-8 border-stone-200">
+                        <div>
+                            <span class="block text-3xl font-medium tracking-tight text-stone-950 mb-1">3 500+</span>
+                            <span class="text-sm font-medium text-stone-500 uppercase tracking-wider">Spokojených klientů</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-medium tracking-tight text-stone-950 mb-1">8+</span>
+                            <span class="text-sm font-medium text-stone-500 uppercase tracking-wider">Let zkušeností</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 relative">
+                    <div class="relative h-[500px] lg:h-[600px] w-full rounded-[2rem] overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&amp;w=2940&amp;auto=format&amp;fit=crop" alt="Barber při práci" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-[1.03]">
+                        <div class="absolute inset-0 bg-stone-950/10 transition-opacity duration-500 group-hover:opacity-0"></div>
+                        <div class="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8">
+                            <div class="backdrop-blur-xl p-4 rounded-2xl border inline-flex items-center gap-4 shadow-2xl bg-white/90 border-white/50">
+                                <div class="w-12 h-12 rounded-xl flex items-center justify-center bg-stone-950 text-amber-500">
+                                    <iconify-icon icon="solar:scissors-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                                </div>
+                                <div class="pr-4">
+                                    <span class="text-xs font-medium text-stone-500 uppercase tracking-wider block mb-0.5">Signature střih</span>
+                                    <p class="font-medium text-base tracking-tight text-stone-950">Precizní práce do detailu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SLUŽBY -->
+        <section id="sluzby" class="mt-24 sm:mt-32 px-4 sm:px-6 reveal">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight mb-4 text-stone-950">Služby pro ostrý vzhled</h2>
+                    <p class="text-stone-500 text-lg font-light">Vyber si střih, úpravu vousů nebo kompletní péči. Každá služba je navržená tak, aby výsledek působil čistě, moderně a přirozeně.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Karta 1 -->
+                <div class="group relative p-2 rounded-[2rem] shadow-sm hover:shadow-2xl hover:shadow-stone-200/50 transition-all duration-500 bg-white hover:-translate-y-1 flex flex-col h-full">
+                    <div class="h-56 rounded-[1.5rem] overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?q=80&amp;w=2000&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[20%] group-hover:grayscale-0" alt="Pánský střih">
+                    </div>
+                    <div class="px-5 pb-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-medium tracking-tight mb-2 text-stone-950">Pánský střih</h3>
+                        <p class="text-stone-500 text-sm mb-6 font-light flex-1">Konzultace, mytí, střih podle tvaru obličeje a finální styling.</p>
+                        
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-medium text-stone-400 flex items-center gap-1.5"><iconify-icon icon="solar:clock-circle-linear"></iconify-icon> 45 min</span>
+                            <span class="text-lg font-medium text-amber-600">od 590 Kč</span>
+                        </div>
+                        <a href="#rezervace" class="w-full py-3 px-4 rounded-xl text-center text-sm font-medium transition-colors bg-stone-50 text-stone-900 group-hover:bg-stone-950 group-hover:text-white">
+                            Vybrat službu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Karta 2 -->
+                <div class="group relative p-2 rounded-[2rem] shadow-sm hover:shadow-2xl hover:shadow-stone-200/50 transition-all duration-500 bg-white hover:-translate-y-1 flex flex-col h-full">
+                    <div class="h-56 rounded-[1.5rem] overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?q=80&amp;w=2670&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[20%] group-hover:grayscale-0" alt="Fade střih">
+                        <div class="absolute top-4 right-4 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-medium shadow-sm bg-white/90 text-amber-600">Nejoblíbenější</div>
+                    </div>
+                    <div class="px-5 pb-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-medium tracking-tight mb-2 text-stone-950">Fade střih</h3>
+                        <p class="text-stone-500 text-sm mb-6 font-light flex-1">Čistý fade, ostré přechody a detailní dokončení kontur.</p>
+                        
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-medium text-stone-400 flex items-center gap-1.5"><iconify-icon icon="solar:clock-circle-linear"></iconify-icon> 60 min</span>
+                            <span class="text-lg font-medium text-amber-600">od 690 Kč</span>
+                        </div>
+                        <a href="#rezervace" class="w-full py-3 px-4 rounded-xl text-center text-sm font-medium transition-colors bg-stone-50 text-stone-900 group-hover:bg-stone-950 group-hover:text-white">
+                            Vybrat službu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Karta 3 -->
+                <div class="group relative p-2 rounded-[2rem] shadow-sm hover:shadow-2xl hover:shadow-stone-200/50 transition-all duration-500 bg-white hover:-translate-y-1 flex flex-col h-full">
+                    <div class="h-56 rounded-[1.5rem] overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1504194921103-f8b80cadd5e4?q=80&amp;w=2670&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[20%] group-hover:grayscale-0" alt="Úprava vousů">
+                    </div>
+                    <div class="px-5 pb-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-medium tracking-tight mb-2 text-stone-950">Úprava vousů</h3>
+                        <p class="text-stone-500 text-sm mb-6 font-light flex-1">Tvarování vousů, kontury, horký ručník a prémiový olej.</p>
+                        
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-medium text-stone-400 flex items-center gap-1.5"><iconify-icon icon="solar:clock-circle-linear"></iconify-icon> 30 min</span>
+                            <span class="text-lg font-medium text-amber-600">od 390 Kč</span>
+                        </div>
+                        <a href="#rezervace" class="w-full py-3 px-4 rounded-xl text-center text-sm font-medium transition-colors bg-stone-50 text-stone-900 group-hover:bg-stone-950 group-hover:text-white">
+                            Vybrat službu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Karta 4 -->
+                <div class="group relative p-2 rounded-[2rem] shadow-sm hover:shadow-2xl hover:shadow-stone-200/50 transition-all duration-500 bg-stone-950 hover:-translate-y-1 flex flex-col h-full">
+                    <div class="h-56 rounded-[1.5rem] overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&amp;w=2000&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" alt="Kompletní balíček">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="px-5 pb-6 flex-1 flex flex-col relative z-10">
+                        <h3 class="text-xl font-medium tracking-tight mb-2 text-white">Kompletní balíček</h3>
+                        <p class="text-stone-400 text-sm mb-6 font-light flex-1">Střih, vousy, kontury, styling a finální úprava pro maximální efekt.</p>
+                        
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-medium text-stone-500 flex items-center gap-1.5"><iconify-icon icon="solar:clock-circle-linear"></iconify-icon> 75 min</span>
+                            <span class="text-lg font-medium text-amber-500">od 990 Kč</span>
+                        </div>
+                        <a href="#rezervace" class="w-full py-3 px-4 rounded-xl text-center text-sm font-medium transition-colors bg-amber-600 text-white hover:bg-amber-500">
+                            Vybrat službu
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. PROČ SI VYBRAT NÁS -->
+        <section class="mt-24 sm:mt-32 rounded-[2rem] overflow-hidden relative py-24 px-6 sm:px-12 bg-stone-950 text-white reveal">
+            <div class="absolute inset-0 bg-noise"></div>
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+            
+            <div class="relative z-10 max-w-4xl mx-auto text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight mb-6">Proč chodit právě k nám?</h2>
+                <p class="text-lg font-light text-stone-400 max-w-2xl mx-auto">Spojujeme precizní řemeslo, pohodlný zážitek a výsledek, který je vidět hned po odchodu.</p>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="backdrop-blur-md p-8 lg:p-10 rounded-[2rem] border text-center transition-all duration-300 bg-white/5 border-white/10 hover:bg-white/10 hover:border-white/20">
+                    <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 bg-white/10 text-amber-500 border border-white/5">
+                        <iconify-icon icon="solar:user-id-linear" width="32" height="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight mb-3">Zkušení barbeři</h3>
+                    <p class="font-light text-sm text-stone-400 leading-relaxed">Každý střih řešíme podle tvaru obličeje, typu vlasů a stylu klienta.</p>
+                </div>
+
+                <div class="backdrop-blur-md p-8 lg:p-10 rounded-[2rem] border text-center transition-all duration-300 bg-white/5 border-white/10 hover:bg-white/10 hover:border-white/20">
+                    <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 bg-white/10 text-amber-500 border border-white/5">
+                        <iconify-icon icon="solar:sofa-2-linear" width="32" height="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight mb-3">Prémiová atmosféra</h3>
+                    <p class="font-light text-sm text-stone-400 leading-relaxed">Pohodlné křeslo, klidné prostředí, káva a čas jen pro tebe.</p>
+                </div>
+
+                <div class="backdrop-blur-md p-8 lg:p-10 rounded-[2rem] border text-center transition-all duration-300 bg-white/5 border-white/10 hover:bg-white/10 hover:border-white/20">
+                    <div class="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 bg-white/10 text-amber-500 border border-white/5">
+                        <iconify-icon icon="solar:medal-ribbons-star-linear" width="32" height="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-medium tracking-tight mb-3">Výsledek bez náhody</h3>
+                    <p class="font-light text-sm text-stone-400 leading-relaxed">Čisté kontury, přesný styling a úprava, která drží i další dny.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. REFERENCE -->
+        <section id="reference" class="py-24 sm:py-32 reveal overflow-hidden">
+            <div class="text-center mb-16">
+                <span class="text-amber-600 font-medium uppercase text-xs tracking-wider mb-4 block">Reference</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-stone-950">Klienti, kteří se vrací</h2>
+            </div>
+
+            <div class="relative flex items-center justify-center h-[400px] w-full max-w-5xl mx-auto glass-card-stack perspective-1000">
+                
+                <!-- Reference 1 -->
+                <div class="glass-card absolute w-[320px] sm:w-[380px] transition-all duration-500 ease-out z-10" style="transform: rotate(-6deg) translateX(-15px);">
+                    <div class="p-8 rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] backdrop-blur-xl bg-white/80 border border-white/60">
+                        <div class="flex text-amber-400 mb-6 gap-1">
+                            <iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                        </div>
+                        <p class="text-stone-700 text-base leading-relaxed mb-6 font-light">
+                            „Konečně barber, kde mi střih sedí i po týdnu. Skvělý přístup, čistá práce a příjemná atmosféra.“
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-stone-400 font-medium">MK</div>
+                            <div>
+                                <div class="text-sm font-medium text-stone-950">Martin K.</div>
+                                <div class="text-xs text-stone-500">Stálý klient</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reference 2 -->
+                <div class="glass-card absolute w-[320px] sm:w-[380px] transition-all duration-500 ease-out z-20" style="transform: rotate(0deg) translateY(-10px); box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);">
+                    <div class="p-8 rounded-[2rem] shadow-2xl backdrop-blur-xl bg-white border border-white">
+                        <div class="flex text-amber-400 mb-6 gap-1">
+                            <iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                        </div>
+                        <p class="text-stone-800 text-base leading-relaxed mb-6 font-light">
+                            „Přišel jsem jen na rychlý střih, ale výsledek mě fakt překvapil. Vypadá to mnohem líp než v běžném salonu.“
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-stone-950 text-white flex items-center justify-center font-medium">AR</div>
+                            <div>
+                                <div class="text-sm font-medium text-stone-950">Adam R.</div>
+                                <div class="text-xs text-stone-500">Nový klient</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reference 3 -->
+                <div class="glass-card absolute w-[320px] sm:w-[380px] transition-all duration-500 ease-out z-10" style="transform: rotate(6deg) translateX(15px);">
+                    <div class="p-8 rounded-[2rem] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] backdrop-blur-xl bg-white/80 border border-white/60">
+                        <div class="flex text-amber-400 mb-6 gap-1">
+                            <iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon><iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                        </div>
+                        <p class="text-stone-700 text-base leading-relaxed mb-6 font-light">
+                            „Vousy i fade perfektní. Líbí se mi, že se mě nejdřív zeptali, co chci, a pak poradili, co bude vypadat nejlíp.“
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-stone-400 font-medium">TV</div>
+                            <div>
+                                <div class="text-sm font-medium text-stone-950">Tomáš V.</div>
+                                <div class="text-xs text-stone-500">Stálý klient</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. OTEVÍRACÍ DOBA -->
+        <section id="oteviraci-doba" class="mt-12 px-4 sm:px-6 reveal">
+            <div class="p-8 sm:p-16 lg:p-20 overflow-hidden text-center bg-white border border-stone-200/60 rounded-[2.5rem] relative shadow-sm">
+                <div class="absolute top-1/2 left-1/2 w-[600px] h-[600px] rounded-full mix-blend-multiply filter blur-[80px] opacity-30 -translate-x-1/2 -translate-y-1/2 bg-stone-100 pointer-events-none"></div>
+                
+                <div class="relative z-10 max-w-2xl mx-auto">
+                    <div class="w-16 h-16 mx-auto mb-8 rounded-2xl bg-stone-50 border border-stone-100 flex items-center justify-center text-stone-950 shadow-sm">
+                        <iconify-icon icon="solar:calendar-linear" width="32" height="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight mb-10 text-stone-950">Otevírací doba</h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto">
+                        <div class="p-6 rounded-2xl bg-stone-50 border border-stone-100/50">
+                            <span class="block text-xs text-stone-500 font-medium uppercase tracking-wider mb-3">Út — Pá</span>
+                            <span class="text-2xl font-medium tracking-tight text-stone-950">10:00 – 20:00</span>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-stone-50 border border-stone-100/50">
+                            <span class="block text-xs text-stone-500 font-medium uppercase tracking-wider mb-3">So — Ne</span>
+                            <span class="text-2xl font-medium tracking-tight text-stone-950">09:00 – 18:00</span>
+                        </div>
+                    </div>
+                    <p class="mt-10 text-stone-500 font-light text-sm">V pondělí máme zavřeno. Doporučujeme rezervaci předem.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. LOKACE -->
+        <section id="lokace" class="mt-6 px-4 sm:px-6 reveal">
+            <div class="rounded-[2.5rem] overflow-hidden relative h-[450px] group bg-stone-200">
+                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&amp;w=2674&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover opacity-80 grayscale group-hover:grayscale-[50%] transition-all duration-700" alt="Mapa">
+                <div class="absolute inset-0 bg-stone-950/20 group-hover:bg-stone-950/10 transition-colors duration-500"></div>
+
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 backdrop-blur-xl p-8 sm:p-10 rounded-[2rem] shadow-2xl text-center max-w-sm w-[90%] bg-white/95 border border-white">
+                    <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-5 bg-stone-950 text-white shadow-lg">
+                        <iconify-icon icon="solar:map-point-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-2xl font-medium tracking-tight mb-3 text-stone-950">Najdeš nás v centru Prahy</h3>
+                    <p class="font-light text-stone-500 mb-8">Demo ulice 12<br>Praha 1, 110 00</p>
+                    <a href="#" class="inline-flex items-center gap-2 text-sm font-medium border-b border-stone-950 pb-1 transition-colors text-stone-950 hover:text-amber-600 hover:border-amber-600">
+                        Zobrazit trasu
+                        <iconify-icon icon="solar:arrow-right-up-linear" width="16" height="16"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. REZERVACE -->
+        <section id="rezervace" class="mt-24 sm:mt-32 mb-24 px-4 sm:px-6 reveal">
+            <div class="rounded-[2.5rem] p-6 sm:p-12 lg:p-16 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border flex flex-col lg:flex-row gap-12 lg:gap-24 bg-white border-stone-200/60">
+                
+                <div class="lg:w-5/12">
+                    <span class="text-amber-600 font-medium uppercase text-xs tracking-wider mb-4 block">Rezervace</span>
+                    <h2 class="text-4xl sm:text-5xl font-medium tracking-tight mb-6 text-stone-950">Rezervuj si své křeslo</h2>
+                    <p class="text-stone-500 text-lg font-light mb-12 max-w-md">Vyber službu, datum a nech nám kontakt. Ozveme se ti s potvrzením termínu.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-5 group">
+                            <div class="w-12 h-12 shrink-0 rounded-xl flex items-center justify-center group-hover:bg-stone-950 group-hover:text-white transition-colors bg-stone-50 border border-stone-100 text-stone-950">
+                                <iconify-icon icon="solar:phone-calling-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div class="pt-1">
+                                <span class="block text-xs font-medium text-stone-400 uppercase tracking-wider mb-1">Telefon</span>
+                                <a href="tel:+420777123456" class="text-xl font-medium tracking-tight hover:text-amber-600 transition-colors text-stone-950">+420 777 123 456</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5 group">
+                            <div class="w-12 h-12 shrink-0 rounded-xl flex items-center justify-center group-hover:bg-stone-950 group-hover:text-white transition-colors bg-stone-50 border border-stone-100 text-stone-950">
+                                <iconify-icon icon="solar:letter-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div class="pt-1">
+                                <span class="block text-xs font-medium text-stone-400 uppercase tracking-wider mb-1">Email</span>
+                                <a href="mailto:rezervace@blackcrown.cz" class="text-lg font-medium tracking-tight hover:text-amber-600 transition-colors text-stone-950">rezervace@blackcrown.cz</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-7/12 rounded-[2rem] p-6 sm:p-10 bg-[#F7F7F6] border border-stone-200/50">
+                    <form action="#" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-xs font-medium text-stone-500 uppercase tracking-wider pl-1">Datum</label>
+                                <input type="date" class="w-full border border-stone-200/80 rounded-xl px-4 py-3.5 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none shadow-sm font-medium bg-white text-stone-950 transition-all">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-medium text-stone-500 uppercase tracking-wider pl-1">Služba</label>
+                                <div class="relative">
+                                    <select class="w-full border border-stone-200/80 rounded-xl px-4 py-3.5 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none shadow-sm appearance-none font-medium bg-white text-stone-950 transition-all cursor-pointer">
+                                        <option value="" disabled="" selected="">Vyberte službu</option>
+                                        <option>Pánský střih</option>
+                                        <option>Fade střih</option>
+                                        <option>Úprava vousů</option>
+                                        <option>Kompletní balíček</option>
+                                    </select>
+                                    <iconify-icon icon="solar:alt-arrow-down-linear" class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-stone-400" width="20"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-medium text-stone-500 uppercase tracking-wider pl-1">Jméno</label>
+                            <input type="text" class="w-full border border-stone-200/80 rounded-xl px-4 py-3.5 placeholder-stone-400 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none shadow-sm bg-white text-stone-950 font-medium transition-all" placeholder="Tvé celé jméno">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-medium text-stone-500 uppercase tracking-wider pl-1">Telefon</label>
+                            <input type="tel" class="w-full border border-stone-200/80 rounded-xl px-4 py-3.5 placeholder-stone-400 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none shadow-sm bg-white text-stone-950 font-medium transition-all" placeholder="+420 ...">
+                        </div>
+                        
+                        <div class="pt-2">
+                             <label class="flex items-start gap-3 cursor-pointer group">
+                                <div class="relative w-5 h-5 mt-0.5 shrink-0 rounded border flex items-center justify-center transition-colors group-hover:border-amber-500 border-stone-300 bg-white">
+                                    <input type="checkbox" class="peer appearance-none w-full h-full absolute inset-0 cursor-pointer rounded">
+                                    <iconify-icon icon="solar:check-read-linear" class="opacity-0 peer-checked:opacity-100 transition-opacity text-amber-600" width="16" stroke-width="2"></iconify-icon>
+                                </div>
+                                <span class="text-sm text-stone-500 leading-snug select-none">Chci dostávat tipy na péči o vlasy a vousy.</span>
+                            </label>
+                        </div>
+
+                        <button type="button" class="w-full font-medium text-base py-4 rounded-xl mt-4 flex items-center justify-center gap-2 group transition-all shadow-lg shadow-amber-600/20 bg-amber-600 text-white hover:bg-amber-500 hover:shadow-amber-600/30 hover:-translate-y-0.5">
+                            Odeslat rezervaci
+                            <iconify-icon icon="solar:arrow-right-linear" width="20" height="20" stroke-width="1.5" class="transition-transform group-hover:translate-x-1"></iconify-icon>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FOOTER -->
+        <footer class="py-12 px-6 flex flex-col md:flex-row items-start justify-between border-t gap-12 border-stone-200/60 mt-10">
+            <div class="space-y-5 max-w-xs">
+                <div class="flex items-center gap-3">
+                    <div class="p-2 rounded-xl border flex items-center justify-center bg-stone-950 border-stone-800 text-amber-500">
+                         <iconify-icon icon="solar:crown-linear" width="24" height="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <span class="font-medium tracking-tight text-lg text-stone-950 uppercase">Black Crown</span>
+                </div>
+                <p class="text-sm text-stone-500 leading-relaxed font-light">Prémiový barbershop pro muže, kteří chtějí čistý střih, ostrý styl a sebevědomý vzhled.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-12 sm:gap-24 text-sm w-full md:w-auto">
+                <div>
+                    <h4 class="font-medium mb-4 text-stone-950 uppercase tracking-wider text-xs">Podnik</h4>
+                    <ul class="space-y-3 text-stone-500 font-light">
+                        <li><a href="#o-nas" class="transition-colors hover:text-amber-600">O nás</a></li>
+                        <li><a href="#sluzby" class="transition-colors hover:text-amber-600">Služby</a></li>
+                        <li><a href="#reference" class="transition-colors hover:text-amber-600">Reference</a></li>
+                        <li><a href="#rezervace" class="transition-colors hover:text-amber-600">Rezervace</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4 text-stone-950 uppercase tracking-wider text-xs">Návštěva</h4>
+                    <ul class="space-y-3 text-stone-500 font-light">
+                        <li><a href="#lokace" class="transition-colors hover:text-amber-600">Adresa</a></li>
+                        <li><a href="#oteviraci-doba" class="transition-colors hover:text-amber-600">Otevírací doba</a></li>
+                        <li><a href="#rezervace" class="transition-colors hover:text-amber-600">Kontakt</a></li>
+                        <li><a href="#" class="transition-colors hover:text-amber-600">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4 text-stone-950 uppercase tracking-wider text-xs">Sledujte nás</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center transition-all bg-white border border-stone-200/80 hover:border-amber-500 hover:text-amber-600 text-stone-600 shadow-sm">
+                            <iconify-icon icon="solar:camera-linear" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center transition-all bg-white border border-stone-200/80 hover:border-amber-500 hover:text-amber-600 text-stone-600 shadow-sm">
+                             <iconify-icon icon="solar:letter-opened-linear" width="20"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        <div class="text-center pb-8 pt-8 mt-4 text-xs font-light text-stone-400 border-t border-stone-200/60">
+            © 2026 BLACK CROWN BARBERS. Demo web pro portfolio.
+        </div>
+
+    </div>
+
+    <!-- Scroll Animace JS (Minimal) -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal");
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            reveals.forEach(reveal => observer.observe(reveal));
+        });
+    </script>
+
+</body></html>
